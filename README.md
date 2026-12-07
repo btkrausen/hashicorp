@@ -118,18 +118,6 @@ Grouped by track and ordered as a learning path (Beginner → Certification → 
 
 ---
 
-## 🤝 Looking for Coaching?
-
-📝 Prepping for a certification exam?
-🏆 Want guidance on HashiCorp best practices?
-🫵 Trying to break into cloud computing?
-
-<p align="left">
-  <a href="https://btk.me/meet"><img src="https://img.shields.io/badge/%F0%9F%93%85%20Book%20a%20Coaching%20Session-blueviolet?style=for-the-badge&logoColor=white" alt="Book a coaching session"/></a>
-</p>
-
----
-
 ## 📚 My Bookshelf
 
 Books I've authored on emerging technologies:
